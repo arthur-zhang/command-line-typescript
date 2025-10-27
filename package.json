@@ -1,0 +1,26 @@
+{
+  "name": "command-line-ts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "bun run src/index.ts",
+    "start": "bun run dist/index.js",
+    "echo": "bun run src/echo/echo.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:bun": "bun test src/echo/echo.bun.test.ts",
+    "test:deno": "deno test --allow-all src/echo/echo.deno.test.ts"
+  },
+  "dependencies": {
+    "commander": "^14.0.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.5",
+    "typescript": "^5.5.3"
+  },
+  "private": true
+}
